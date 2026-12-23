@@ -1,0 +1,4 @@
+1. Client (curl + X-Device-ID) ──[HTTPS]──▶ Pingora (Ingress :8443) ──[HTTP]──▶ IoT Device
+2. IoT Device                  ──[HTTP]───▶ Pingora (Egress  :8080) ──[HTTPS]─▶ api.cerebras.ai
+3. api.cerebras.ai             ──[HTTPS]──▶ Pingora (Egress  :8080) ──[HTTP]──▶ IoT Device
+4. IoT Device                  ──[HTTP]───▶ Pingora (Ingress :8443) ──[HTTPS]─▶ Client (curl)

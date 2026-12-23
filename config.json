@@ -1,0 +1,19 @@
+{
+  "ingress_https_addr": "0.0.0.0:8443",
+  "tls_cert_path": "/etc/pingora/cert.pem",
+  "tls_key_path": "/etc/pingora/key.pem",
+  "client_token": "super-secret-client-token",
+  "egress_http_addr": "0.0.0.0:8080",
+  "timeout_secs": 60,
+  "allowed_egress_domains": [
+    "api.cerebras.ai"
+  ],
+  "devices": {
+    "sensor-living-room": {
+      "local_ip": "192.168.1.101",
+      "local_port": 80,
+      "api_key": "csk-your-cerebras-key"
+    }
+  }
+}
+
